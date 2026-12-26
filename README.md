@@ -349,6 +349,7 @@ All modules are prefixed `open_` to distinguish from vendor SDK modules. The set
 | `open_ir` | Infrared receiver | | x | x | x | x | x | | |
 | `open_rtc` | Real-time clock | x | x | x | x | x | | | |
 | `open_pm` | Power management | | | | | x | | | x |
+| `open_pm_stub` | PM module id only, no voltage setup (instead of `open_pm`) | | | | | | | | x (hi3516cv6xx only) |
 | `open_fisheye` | Fisheye correction | | | | | x | | | |
 | `open_nnie` | Neural network engine | | | | | | x | | |
 | `open_gdc` | Geometric distortion | | | | | | x | | |

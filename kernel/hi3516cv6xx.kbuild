@@ -168,6 +168,11 @@ obj-m += $(PREFIX)ive.o
 obj-m += $(PREFIX)svp_npu.o
 obj-m += $(PREFIX)aiisp.o
 obj-m += $(PREFIX)pm.o
+
+# open_pm_stub registers OT_ID_PM without the vendor SVB voltage setup.
+# Load it instead of open_pm on boards where open_pm freezes the SoC.
+$(PREFIX)pm_stub-objs := pm_stub/hi3516cv6xx/pm_stub.o
+obj-m += $(PREFIX)pm_stub.o
 obj-m += $(PREFIX)uvc.o
 obj-m += $(PREFIX)devstat.o
 obj-m += $(PREFIX)user_proc.o
